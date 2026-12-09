@@ -15,7 +15,7 @@ I build and test machine learning systems, from deep learning on EEG data to LLM
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**enterprise-faq-rag**](https://github.com/abdulazeemsikander/enterprise-faq-rag) | FAQ assistant that answers only from its knowledge base and says "I don't know" when the context is missing | LangGraph, LangChain, FAISS/Chroma, Hugging Face, FastAPI, Docker, pytest |
+| [**Enterprise-Faq-Rag**](https://github.com/abdulazeemsikander/enterprise-faq-rag) | FAQ assistant that answers only from its knowledge base and says "I don't know" when the context is missing | LangGraph, LangChain, FAISS/Chroma, Hugging Face, FastAPI, Docker, pytest |
 | [**Chat_Bot**](https://github.com/abdulazeemsikander/Chat_Bot) | Chat assistant with a CLI and a Gradio web app, with token limits and a cost report per session | Groq API, Gradio, Python |
 | [**NoHarm-Survey**](https://github.com/abdulazeemsikander/NoHarm-Survey) | Web survey on ethical and medical decisions, built and deployed at HPI | Flask, SQL, HTML/CSS, CI/CD |
 | [**Bluesky-Survey-Bot**](https://github.com/abdulazeemsikander/Bluesky-Survey-Bot) | Scheduled bot that posts study invitations with rotating templates and logs every post | Python, Bluesky API, cron |

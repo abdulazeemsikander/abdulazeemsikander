@@ -3,7 +3,6 @@
 **ML Engineer · Data Scientist · AI Engineer** · Berlin, Germany
 
 I build and test machine learning systems, from deep learning on EEG data to LLM apps with RAG.
-I care about one question most: *how do I know this model is really working?*
 
 - 🔬 **Now:** Master's thesis at **Fraunhofer HHI** (Berlin). I study how lossy compression of EEG data affects deep-learning seizure detection. About 3,500 PyTorch models trained on a SLURM GPU cluster, three public datasets, per-patient cross-validation and statistical tests.
 - 🏥 **Before:** Research assistant at **Hasso Plattner Institute (HPI)**. I built and ran the NoHarm survey web app (Flask, SQL) and its data pipeline.
